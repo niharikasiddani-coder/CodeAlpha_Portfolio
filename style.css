@@ -1,0 +1,95 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+nav {
+    background-color: #222;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 40px;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+section:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 8px;
+}
+
+.project-card {
+    background: #f9f9f9;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+section {
+    min-height: 200px;
+    padding: 20px;
+}
+
+.btn {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #555;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+}
+
+@media (max-width: 768px) {
+    section {
+        margin: 10px;
+        padding: 20px;
+    }
+}
